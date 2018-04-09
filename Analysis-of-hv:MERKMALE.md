@@ -1,40 +1,40 @@
 [...]
-Bauform:                       HdO RIC mit P-Hörer &#xd;
-Bauart-Nr.:                    DHI 7117&#xd;
-Schutzklasse:                  IP 67 &#xd;
-Gerät baugleich mit:           - &#xd;
-Anzahl der Kanäle:             20-kanalig &#xd;
-Verstärkung:                   70 dB bei 1,6 kHz &#xd;
-OSPL 90:                       134 dB &#xd;
-Signalverarbeitung:            digital &#xd;
-Mikrofone:                     2 Richtmikrofone &#xd;
-Mikrofonsystem:                dual mit Richtcharakteristik &#xd;
-Ausgangsschalldruckbegrenzung: ja (MPO) &#xd;
-Einstellbare Parameter:        alle digital programmierbar &#xd;
-Verstärkungsregelung:          automatisch, manuell &#xd;
-AGC-Regelsysteme:              AGC I, Anzahl 20 &#xd;
-                               AGC O, Anzahl 20&#xd;
-Klangblenden:                  ja/Verstärkung in 20 Bändern individuell&#xd;
-                               einstellbar &#xd;
-Schaltung mehrerer &#xd;
-Programme möglich:             ja/6 &#xd;
-Hochfrequenzbereich &#xd;
-transponierende Software:      - &#xd;
-Störschall unterdrückende &#xd;
-Softwareauslegung:             ja &#xd;
-Rückkopplungsauslöschung:      ja &#xd;
-Batterietyp:                   ZL 312 &#xd;
-Telefonspule:                  ja &#xd;
-Audioeingang:                  ja &#xd;
-Fernbedienung optional:        ja &#xd;
-Wireless:                      ja &#xd;
-Sonstige Ausstattungen:        Rückkopplungsmanagement, Störge- &#xd;
-                               räuschreduktion, Sprachanhebung, &#xd;
-                               SoundSmoothing, eWindScreen, &#xd;
-                               DataLogging, e2e wireless 2.0, &#xd;
-                               TrueEar, SpeechFocus, Soundbril- &#xd;
-                               liance, AutoPhone, Situationser- &#xd;
-                               kennung, Tinnitus Noiser etc.&#xd;
+`Bauform:                       HdO RIC mit P-Hörer &#xd;`
+`Bauart-Nr.:                    DHI 7117&#xd;`
+`Schutzklasse:                  IP 67 &#xd;`
+`Gerät baugleich mit:           - &#xd;`
+`Anzahl der Kanäle:             20-kanalig &#xd;`
+`Verstärkung:                   70 dB bei 1,6 kHz &#xd;`
+`OSPL 90:                       134 dB &#xd;`
+`Signalverarbeitung:            digital &#xd;`
+`Mikrofone:                     2 Richtmikrofone &#xd;`
+`Mikrofonsystem:                dual mit Richtcharakteristik &#xd;`
+`Ausgangsschalldruckbegrenzung: ja (MPO) &#xd;`
+`Einstellbare Parameter:        alle digital programmierbar &#xd;`
+`Verstärkungsregelung:          automatisch, manuell &#xd;`
+`AGC-Regelsysteme:              AGC I, Anzahl 20 &#xd;`
+                               `AGC O, Anzahl 20&#xd;`
+`Klangblenden:                  ja/Verstärkung in 20 Bändern individuell&#xd;`
+                               `einstellbar &#xd;`
+`Schaltung mehrerer &#xd;`
+`Programme möglich:             ja/6 &#xd;`
+`Hochfrequenzbereich &#xd;`
+`transponierende Software:      - &#xd;`
+`Störschall unterdrückende &#xd;`
+`Softwareauslegung:             ja &#xd;`
+`Rückkopplungsauslöschung:      ja &#xd;`
+`Batterietyp:                   ZL 312 &#xd;`
+`Telefonspule:                  ja &#xd;`
+`Audioeingang:                  ja &#xd;`
+`Fernbedienung optional:        ja &#xd;`
+`Wireless:                      ja &#xd;`
+`Sonstige Ausstattungen:        Rückkopplungsmanagement, Störge- &#xd;`
+                               `räuschreduktion, Sprachanhebung, &#xd;`
+                               `SoundSmoothing, eWindScreen, &#xd;`
+                               `DataLogging, e2e wireless 2.0, &#xd;`
+                               `TrueEar, SpeechFocus, Soundbril- &#xd;`
+                               `liance, AutoPhone, Situationser- &#xd;`
+                               `kennung, Tinnitus Noiser etc.&#xd;`
 [...]
 
 # Battery (Batterietyp:)
