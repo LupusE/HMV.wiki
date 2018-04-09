@@ -1,8 +1,8 @@
 [...]
-Bauform:                       HdO RIC mit P-Hörer &#xd;
-Bauart-Nr.:                    DHI 7117&#xd;
-Schutzklasse:                  IP 67 &#xd;
-Gerät baugleich mit:           - &#xd;
+Bauform:                       HdO RIC mit P-Hörer &#xd;</br>
+Bauart-Nr.:                    DHI 7117&#xd;</br>
+Schutzklasse:                  IP 67 &#xd;<br>
+Gerät baugleich mit:           - &#xd;<br>
 Anzahl der Kanäle:             20-kanalig &#xd;
 Verstärkung:                   70 dB bei 1,6 kHz &#xd;
 OSPL 90:                       134 dB &#xd;
